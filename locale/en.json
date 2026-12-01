@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DLNA / Miracast Cast",
+    "description": "Send this screen to a TV on the same Wi-Fi. Click the TV icon in the sidebar, pick the device, then Start casting. System cast (Miracast) has the lowest latency and carries sound, but Windows does not let a program open a session: the plugin opens Cast in Quick settings and you pick the TV there (switch the TV to Screen Mirroring first); it switches to mirror mode once attached. DLNA direct can include system sound and downloads FFmpeg once on first use (about 196 MB, into the plugin folder only, nothing system-wide). Windows only.",
+    "detail": "docs/PREVIEW.md"
+  }
+}

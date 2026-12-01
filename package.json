@@ -1,0 +1,60 @@
+{
+  "name": "dsh-dlna-miracast-tv",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cast this computer's screen to a TV on the same Wi-Fi — Miracast system mirroring or DLNA — from the DSH sidebar. 把本机屏幕投到同一 Wi-Fi 下的电视：系统投屏（Miracast）或 DLNA 直连。",
+  "license": "MIT",
+  "author": "SeekDeepest",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "miracast",
+    "dlna",
+    "dlna-miracast-tv",
+    "screen-mirroring",
+    "upnp",
+    "tv"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV.git"
+  },
+  "homepage": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV#readme",
+  "bugs": {
+    "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
+  "os": [
+    "win32"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

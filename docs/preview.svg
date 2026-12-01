@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A laptop screen mirrored wirelessly to a television">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b8cff"/>
+      <stop offset="1" stop-color="#22c1a6"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b8cff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#22c1a6" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- laptop -->
+  <g>
+    <rect x="60" y="92" width="212" height="132" rx="10" fill="none" stroke="#8b93a7" stroke-width="6"/>
+    <rect x="76" y="108" width="180" height="100" rx="4" fill="url(#screen)" opacity="0.85"/>
+    <rect x="76" y="108" width="180" height="100" rx="4" fill="none" stroke="#8b93a7" stroke-width="3"/>
+    <path d="M40 236h252l16 20H24z" fill="#8b93a7" opacity="0.55"/>
+    <!-- window bars inside the mirrored screen -->
+    <rect x="88" y="122" width="98" height="9" rx="4.5" fill="#ffffff" opacity="0.85"/>
+    <rect x="88" y="140" width="146" height="9" rx="4.5" fill="#ffffff" opacity="0.55"/>
+    <rect x="88" y="158" width="120" height="9" rx="4.5" fill="#ffffff" opacity="0.4"/>
+    <rect x="88" y="176" width="66" height="9" rx="4.5" fill="#ffffff" opacity="0.3"/>
+  </g>
+
+  <!-- wireless waves -->
+  <g fill="none" stroke="url(#wave)" stroke-width="7" stroke-linecap="round">
+    <path d="M300 150a44 44 0 0 1 0 8" opacity="0.35"/>
+    <path d="M318 134a62 62 0 0 1 0 40" opacity="0.6"/>
+    <path d="M338 120a82 82 0 0 1 0 68" opacity="0.85"/>
+  </g>
+
+  <!-- television -->
+  <g>
+    <rect x="376" y="70" width="214" height="134" rx="12" fill="none" stroke="#8b93a7" stroke-width="7"/>
+    <rect x="392" y="86" width="182" height="102" rx="5" fill="url(#screen)" opacity="0.85"/>
+    <rect x="392" y="86" width="182" height="102" rx="5" fill="none" stroke="#8b93a7" stroke-width="3"/>
+    <rect x="406" y="100" width="100" height="9" rx="4.5" fill="#ffffff" opacity="0.85"/>
+    <rect x="406" y="118" width="148" height="9" rx="4.5" fill="#ffffff" opacity="0.55"/>
+    <rect x="406" y="136" width="122" height="9" rx="4.5" fill="#ffffff" opacity="0.4"/>
+    <rect x="406" y="154" width="68" height="9" rx="4.5" fill="#ffffff" opacity="0.3"/>
+    <path d="M470 204v22h26v-22" fill="none" stroke="#8b93a7" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="436" y="226" width="94" height="12" rx="6" fill="#8b93a7" opacity="0.55"/>
+  </g>
+
+  <!-- cast mark on the TV corner, the same idea as the sidebar icon -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <path d="M540 158a14 14 0 0 1 14 14"/>
+    <path d="M540 146a26 26 0 0 1 26 26"/>
+    <circle cx="541" cy="171" r="2.6" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

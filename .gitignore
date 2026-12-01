@@ -1,0 +1,7 @@
+# FFmpeg is downloaded on first use, never committed (173 MB > GitHub's file limit).
+bin/
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
