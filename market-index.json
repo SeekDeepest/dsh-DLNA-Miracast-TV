@@ -38,7 +38,7 @@
         "en": "Mirror this PC to a TV over Miracast, or stream it through DLNA (MPEG-TS / fragmented MP4) with optional system audio. One-time FFmpeg download, no system install.",
         "zh": "用 Miracast 镜像到电视，或用 DLNA（MPEG-TS / 分片 MP4）推流，可选系统声音。FFmpeg 首次运行一次性下载，不装进系统。"
       },
-      "icon": "https://raw.githubusercontent.com/SeekDeepest/dsh-DLNA-Miracast-TV/main/icon.svg",
+      "icon": "https://raw.githubusercontent.com/SeekDeepest/dsh-DLNA-Miracast-TV/main/assets/icon-180.png",
       "author": "SeekDeepest",
       "homepage": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV",
       "repository": {
