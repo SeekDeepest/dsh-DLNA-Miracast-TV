@@ -1,0 +1,7 @@
+# Keep the repository LF-only so diffs stay clean on every platform.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.zip binary
+*.exe binary
