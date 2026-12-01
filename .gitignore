@@ -3,5 +3,6 @@ bin/
 
 node_modules/
 *.log
+*.tgz
 .DS_Store
 Thumbs.db
