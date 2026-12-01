@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-DLNA-Miracast-TV",
+    "zh": "DLNA / Miracast 投屏"
+  },
+  "description": {
+    "en": "Cast this computer screen to a TV on the same Wi-Fi from the DSH sidebar: Miracast system mirroring, or a DLNA relay with link-aware quality presets.",
+    "zh": "从 DSH 左侧栏把本机屏幕投到同一 Wi-Fi 下的电视：系统投屏（Miracast）或 DLNA 直连，按链路自动选画质。"
+  },
+  "metadata": {
+    "categories": {
+      "media": {
+        "title": {
+          "en": "Media",
+          "zh": "媒体"
+        }
+      }
+    },
+    "labels": {
+      "windows": {
+        "title": {
+          "en": "Windows",
+          "zh": "Windows"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-dlna-miracast-tv",
+      "title": {
+        "en": "dsh-DLNA-Miracast-TV",
+        "zh": "DLNA / Miracast 投屏"
+      },
+      "description": {
+        "en": "Mirror this PC to a TV over Miracast, or stream it through DLNA (MPEG-TS / fragmented MP4) with optional system audio. One-time FFmpeg download, no system install.",
+        "zh": "用 Miracast 镜像到电视，或用 DLNA（MPEG-TS / 分片 MP4）推流，可选系统声音。FFmpeg 首次运行一次性下载，不装进系统。"
+      },
+      "icon": "https://raw.githubusercontent.com/SeekDeepest/dsh-DLNA-Miracast-TV/main/icon.svg",
+      "author": "SeekDeepest",
+      "homepage": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV",
+      "repository": {
+        "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV"
+      },
+      "metadata": {
+        "category": "media",
+        "keywords": [
+          "miracast",
+          "dlna",
+          "cast",
+          "screen",
+          "mirror",
+          "upnp",
+          "tv",
+          "windows"
+        ],
+        "labels": [
+          "windows"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796092569,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV",
+            "commit": "e3f64f8ab59f1efb213c0b480b7cb1a5154f5ad9"
+          },
+          "engines": {
+            "dsh": ">=0.2.1"
+          }
+        }
+      ]
+    }
+  ]
+}
